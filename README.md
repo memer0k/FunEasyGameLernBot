@@ -1,2 +1,3 @@
 # FunEasyGameLernBot
-🎮 Telegram bot with mini-games: quiz, guess number, rock-paper-scissors
+> 🤖 **Игровой Telegram бот с тремя мини-играми**  
+> *Викторина, Угадай число, Камень-ножницы-бумага*
