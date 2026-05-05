@@ -21,4 +21,4 @@ cat > CONTRIBUTING.md << 'EOF'
 Есть идея новой игры или функции?
 
 - Создайте Issue с меткой `enhancement`
-- Или напишите в Telegram: [@ваш_телеграм](https://t.me/maksimichkkk)
+- Или напишите в Telegram: [@maksimichkkk](https://t.me/maksimichkkk)
